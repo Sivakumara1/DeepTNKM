@@ -1,0 +1,10 @@
+Metadata-Version: 2.4
+Name: nn
+Version: 0.1.0
+Summary: From-scratch JAX neural-network implementations for learning
+Requires-Python: >=3.11
+Requires-Dist: jax[cpu]>=0.4.35
+Requires-Dist: jaxtyping>=0.2.36
+Requires-Dist: numpy>=1.26
+Requires-Dist: optax>=0.2.3
+Requires-Dist: tnkm>=0.1

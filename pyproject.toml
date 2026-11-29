@@ -1,0 +1,28 @@
+[project]
+name = "nn"
+version = "0.1.0"
+description = "From-scratch JAX neural-network implementations for learning"
+requires-python = ">=3.11"
+dependencies = [
+    "jax[cpu]>=0.4.35",
+    "jaxtyping>=0.2.36",
+    "numpy>=1.26",
+    "optax>=0.2.3",
+    "tnkm>=0.1",
+]
+
+[dependency-groups]
+dev = [
+    "pytest>=8.3",
+]
+
+[tool.uv]
+package = true
+default-groups = ["dev"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
